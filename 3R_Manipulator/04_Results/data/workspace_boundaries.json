@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "wrist_min_m": 0.12940952255126034,
+    "wrist_max_m": 0.5,
+    "reach_min_m": 0.029409522551260336,
+    "reach_max_m": 0.6,
+    "dex_outer_m": 0.4,
+    "dex_annulus_inner_m": 0.22940952255126035
+  },
+  "joint_limit_cases": [
+    {
+      "elbow_limit_deg": 120,
+      "wrist_min_m": 0.25000000000000006,
+      "wrist_max_m": 0.5,
+      "reach_min_m": 0.15000000000000005,
+      "reach_max_m": 0.6,
+      "dex_outer_m": 0.4,
+      "dex_annulus_inner_m": 0.3500000000000001
+    },
+    {
+      "elbow_limit_deg": 150,
+      "wrist_min_m": 0.12940952255126034,
+      "wrist_max_m": 0.5,
+      "reach_min_m": 0.029409522551260336,
+      "reach_max_m": 0.6,
+      "dex_outer_m": 0.4,
+      "dex_annulus_inner_m": 0.22940952255126035
+    },
+    {
+      "elbow_limit_deg": 180,
+      "wrist_min_m": 0.0,
+      "wrist_max_m": 0.5,
+      "reach_min_m": 0,
+      "reach_max_m": 0.6,
+      "dex_outer_m": 0.4,
+      "dex_annulus_inner_m": 0.1
+    }
+  ],
+  "sample_count": 200000,
+  "seed": 4879
+}

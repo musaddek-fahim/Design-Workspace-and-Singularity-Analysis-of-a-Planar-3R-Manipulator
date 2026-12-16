@@ -1,0 +1,29 @@
+{
+  "duration_s": 8,
+  "sample_dt_s": 0.01,
+  "circle_center_m": [
+    0.32,
+    0
+  ],
+  "circle_radius_m": 0.04,
+  "max_position_residual_m": 1.7910547349592614e-16,
+  "max_orientation_residual_rad": 4.440892098500626e-16,
+  "q_min_deg": [
+    -75.89847769738506,
+    117.33549700481147,
+    -75.89847769738506
+  ],
+  "q_max_deg": [
+    -52.60745451744871,
+    137.79960795181395,
+    -52.60745451744874
+  ],
+  "max_abs_qdot_deg_s": [
+    19.83845071609437,
+    13.361987416360805,
+    19.838450716094385
+  ],
+  "minimum_abs_detJ_m2": 0.04198285364288617,
+  "maximum_normalized_condition": 7.899394566064675,
+  "all_joint_limits_satisfied": true
+}

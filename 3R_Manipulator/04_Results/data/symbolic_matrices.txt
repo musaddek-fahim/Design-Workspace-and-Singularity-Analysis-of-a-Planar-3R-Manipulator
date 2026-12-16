@@ -1,0 +1,32 @@
+A1
+Matrix([[cos(q_1), -sin(q_1), 0, L_1*cos(q_1)], [sin(q_1), cos(q_1), 0, L_1*sin(q_1)], [0, 0, 1, d_1], [0, 0, 0, 1]])
+
+A2
+Matrix([[cos(q_2), -sin(q_2), 0, L_2*cos(q_2)], [sin(q_2), cos(q_2), 0, L_2*sin(q_2)], [0, 0, 1, d_2], [0, 0, 0, 1]])
+
+A3
+Matrix([[cos(q_3), -sin(q_3), 0, L_3*cos(q_3)], [sin(q_3), cos(q_3), 0, L_3*sin(q_3)], [0, 0, 1, d_3], [0, 0, 0, 1]])
+
+A1_A2
+Matrix([[cos(q_1 + q_2), -sin(q_1 + q_2), 0, L_1*cos(q_1) + L_2*cos(q_1 + q_2)], [sin(q_1 + q_2), cos(q_1 + q_2), 0, L_1*sin(q_1) + L_2*sin(q_1 + q_2)], [0, 0, 1, d_1 + d_2], [0, 0, 0, 1]])
+
+R_T_H
+Matrix([[cos(q_1 + q_2 + q_3), -sin(q_1 + q_2 + q_3), 0, L_1*cos(q_1) + L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3)], [sin(q_1 + q_2 + q_3), cos(q_1 + q_2 + q_3), 0, L_1*sin(q_1) + L_2*sin(q_1 + q_2) + L_3*sin(q_1 + q_2 + q_3)], [0, 0, 1, d_1 + d_2 + d_3], [0, 0, 0, 1]])
+
+H_T_R
+Matrix([[cos(q_1 + q_2 + q_3), sin(q_1 + q_2 + q_3), 0, -(L_1*sin(q_1) + L_2*sin(q_1 + q_2) + L_3*sin(q_1 + q_2 + q_3))*sin(q_1 + q_2 + q_3) - (L_1*cos(q_1) + L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3))*cos(q_1 + q_2 + q_3)], [-sin(q_1 + q_2 + q_3), cos(q_1 + q_2 + q_3), 0, -(L_1*sin(q_1) + L_2*sin(q_1 + q_2) + L_3*sin(q_1 + q_2 + q_3))*cos(q_1 + q_2 + q_3) + (L_1*cos(q_1) + L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3))*sin(q_1 + q_2 + q_3)], [0, 0, 1, -d_1 - d_2 - d_3], [0, 0, 0, 1]])
+
+pose
+Matrix([[L_1*cos(q_1) + L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3)], [L_1*sin(q_1) + L_2*sin(q_1 + q_2) + L_3*sin(q_1 + q_2 + q_3)], [q_1 + q_2 + q_3]])
+
+J_pose
+Matrix([[-L_1*sin(q_1) - L_2*sin(q_1 + q_2) - L_3*sin(q_1 + q_2 + q_3), -L_2*sin(q_1 + q_2) - L_3*sin(q_1 + q_2 + q_3), -L_3*sin(q_1 + q_2 + q_3)], [L_1*cos(q_1) + L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3), L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3), L_3*cos(q_1 + q_2 + q_3)], [1, 1, 1]])
+
+J_geometric
+Matrix([[-L_1*sin(q_1) - L_2*sin(q_1 + q_2) - L_3*sin(q_1 + q_2 + q_3), -L_2*sin(q_1 + q_2) - L_3*sin(q_1 + q_2 + q_3), -L_3*sin(q_1 + q_2 + q_3)], [L_1*cos(q_1) + L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3), L_2*cos(q_1 + q_2) + L_3*cos(q_1 + q_2 + q_3), L_3*cos(q_1 + q_2 + q_3)], [0, 0, 0], [0, 0, 0], [0, 0, 0], [1, 1, 1]])
+
+det_J
+L_1*L_2*sin(q_2)
+
+extended_elbow_null_vector
+Matrix([[L_2], [-L_1 - L_2], [L_1]])

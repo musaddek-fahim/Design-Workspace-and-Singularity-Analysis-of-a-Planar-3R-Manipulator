@@ -1,0 +1,10 @@
+# Tested build versions. Python 3.12 recommended.
+numpy==2.3.5
+matplotlib==3.10.8
+sympy==1.14.0
+cadquery==2.7.0
+Pillow==12.3.0
+python-docx==1.2.0
+# External programs: FFmpeg for video; Pandoc for report generation.
+# Windows-only SolidWorks conversion: install pywin32 separately.
+PyMuPDF==1.26.6

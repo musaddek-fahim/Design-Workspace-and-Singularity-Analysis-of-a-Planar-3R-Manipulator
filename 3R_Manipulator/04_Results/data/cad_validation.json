@@ -1,0 +1,12 @@
+{
+  "cadquery_version": "2.7.0",
+  "part_count": 12,
+  "rigid_group_count": 4,
+  "all_parts_valid": true,
+  "step_roundtrip_volume_relative_tolerance": 1e-07,
+  "interference_sample_count": 41,
+  "maximum_cross_group_intersection_mm3": 0,
+  "worst_sample": null,
+  "scope": "Sampled demonstration poses only; not an exhaustive collision-free workspace proof.",
+  "solidworks_native_execution": "Not run; SolidWorks unavailable in build environment."
+}

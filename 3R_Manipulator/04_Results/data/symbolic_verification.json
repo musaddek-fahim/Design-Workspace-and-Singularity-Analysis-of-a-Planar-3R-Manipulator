@@ -1,0 +1,7 @@
+{
+  "sympy_version": "1.14.0",
+  "determinant_identity": true,
+  "singular_null_vector": true,
+  "inverse_transform_identity": true,
+  "status": "PASS"
+}
